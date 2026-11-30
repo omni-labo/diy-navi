@@ -5,93 +5,195 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DIY入門ナビ｜電動ドライバー・基本工具の選び方と棚づくり・安全の基本</title>
 <meta name="description" content="DIY初心者向けに、電動ドライバーや基本工具の選び方、木材と塗料の基礎、棚づくりの考え方、安全の基本をわかりやすく解説します。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#F4F2EF] text-stone-800 antialiased">
+<body>
 
-<header class="bg-neutral-800 border-b border-neutral-700 sticky top-0 z-40">
-<div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-<a href="index.html" class="font-bold text-lg text-white">DIY入門<span class="text-orange-500">ナビ</span></a>
-<nav class="text-sm space-x-4">
-<a href="#articles" class="text-neutral-300 hover:text-orange-400">記事一覧</a>
-<a href="privacy.html" class="text-neutral-300 hover:text-orange-400">運営者情報</a>
-</nav>
+<!-- マストヘッド -->
+<header class="masthead">
+<div class="mast-top">
+<span>DIYラボ編集部が運営</span>
+<span>工房のような、小さな専門誌</span>
 </div>
+<div class="mast-rule"></div>
+<div class="mast-title">
+<a href="index.html" class="logo-big">DIY入門<span class="accent">ナビ</span></a>
+<p class="mast-tag">工具選びで失敗しない。電動ドライバーや基本工具の選び方、木材と塗料の基礎、安全の基本をまとめた小さな専門誌です。</p>
+</div>
+<div class="mast-double"></div>
+<nav class="mast-nav">
+<a href="#articles">記事一覧</a>
+<a href="#numbers">数字で見るDIY</a>
+<a href="#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
 </header>
 
-<section class="max-w-4xl mx-auto px-4 pt-10 pb-6 text-center">
-<p class="inline-block bg-orange-600 text-white text-sm font-bold px-4 py-1 rounded-full">初心者向けに基礎から解説</p>
-<h1 class="text-3xl sm:text-4xl font-bold mt-4 leading-snug">工具選びで失敗しない。<br>DIYの第一歩を、基礎からまとめました</h1>
-<p class="text-stone-600 mt-4 leading-relaxed">電動ドライバーの種類の違い、最初にそろえる基本工具、木材と塗料の基礎知識――。<br>ホームセンターで迷わないためのポイントと、安全に作業するための基本を解説します。</p>
+<main class="wrap">
+
+<!-- リード記事 -->
+<section class="lead">
+<p class="lead-kicker">最新記事 ─ 掃除とDIY</p>
+<div class="lead-grid">
+<div>
+<h2><a href="nenmatsu-diy.html">年末大掃除で役立つDIY｜換気扇・水回りの掃除の段取り</a></h2>
+<p class="excerpt">年末大掃除で手が回りにくいのが、換気扇や水回りのような「普段は分解しない場所」です。作業前の安全確認から、部品外しの順序、水垢落とし、高圧洗浄機の使い分けまで、段取りを整理しました。初めての大掃除DIYに、最初に読んでほしい記事です。</p>
+<p class="meta"><span>2026年11月27日公開</span><span>DIYラボ編集部</span><span>読了目安：約7分</span></p>
+<a href="nenmatsu-diy.html" class="btn">記事を読む →</a>
+</div>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/9462224/pexels-photo-9462224.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="キッチンのシンクを掃除する手元">
+<figcaption>Photo: Liliana Drew / Pexels</figcaption>
+</figure>
+</div>
 </section>
 
-<main id="articles" class="max-w-4xl mx-auto px-4 pb-16">
-<h2 class="text-xl font-bold border-l-4 border-orange-600 pl-3 mb-5">記事一覧</h2>
-<div class="grid sm:grid-cols-2 gap-5">
-
-<a href="nenmatsu-diy.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">掃除とDIY</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">年末大掃除で役立つDIY｜換気扇・水回りの掃除の段取り</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">換気扇と水回りは段取りが大事。安全確認から部品外し、水垢落とし、高圧洗浄機の使い分けまで整理しました。</p>
-</a>
-
-<a href="driver.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">電動工具</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">電動ドライバーの選び方｜ドリルドライバーとインパクトドライバーの違い</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">家具の組み立てにはどちらが向く？2つの違いと、電圧（ボルト数）の目安、初心者が最初に買うならどう選ぶかを解説します。</p>
-</a>
-
-<a href="tools.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">工具の基礎</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">基本工具セットの選び方｜最初にそろえるものと買い足しの順番</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">ドライバー、メジャー、水平器、のこぎり……。最初に必要なものと、作品ごとに買い足していく順番の考え方をまとめました。</p>
-</a>
-
-<a href="mokuzai.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">材料の基礎</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">木材と塗料の基礎｜SPF材と集成材の違い、塗料の種類と下地づくり</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">ホームセンターでよく見る木材の特徴と使い分け、水性・油性塗料の違い、仕上がりを左右する下地処理の基本を解説します。</p>
-</a>
-
-<a href="tana.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">実践の考え方</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">棚づくりの考え方｜採寸・水平の取り方と、壁の種類による固定方法の注意</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">DIYの定番「棚」を例に、採寸と水平の基本、石膏ボード壁やコンクリート壁など壁の種類ごとの固定の考え方をまとめました。</p>
-</a>
-
-<a href="anzen.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">安全</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">DIYの安全の基本｜保護具、電動工具の扱い方、賃貸住宅での注意点</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">ケガを防ぐ保護具の選び方、電動工具を使うときの基本ルール、賃貸で原状回復が必要な場合の工夫まで、安全面をまとめました。</p>
-</a>
-
-<a href="drill.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">電動工具</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">電動ドリルドライバーの選び方｜トルク・回転数・バッテリーの見方と最初に揃えるビット</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">スペック表の数値の読み方を解説。トルク（N・m）とクラッチ段数、高速／低速の使い分け、電圧と容量（Ah）の見方、プラスビットや木工ドリルなど最初に揃えるビットの種類をまとめました。</p>
-</a>
-
-<a href="kouatsu.html" class="block bg-white rounded-2xl shadow-sm border border-stone-200 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">電動工具</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">高圧洗浄機の選び方｜水圧・給水方式の見方と使う場所の注意点</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">吐出圧力と水量のバランス、水道直結・自吸・タンクの違い、静音性と近隣への配慮、車や外壁など素材ごとの注意点、ノズルの種類を解説します。</p>
-</a>
-
-<div class="bg-neutral-800 rounded-2xl border border-neutral-700 p-6">
-<p class="text-xs font-bold text-orange-400 bg-neutral-700 inline-block px-2 py-1 rounded">はじめる前に</p>
-<h3 class="font-bold text-lg mt-3 leading-snug text-white">まずは「安全の基本」から読むのがおすすめです</h3>
-<p class="text-sm text-neutral-300 mt-2 leading-relaxed">工具を買う前に、安全の基本を押さえておくと、作業中のヒヤリがぐっと減ります。保護具は最初の道具のひとつと考えてください。</p>
+<!-- 特集枠 -->
+<section class="theme-box">
+<div class="month">
+<p class="m">冬</p>
+<p class="y">季節の特集</p>
 </div>
-
+<div>
+<h2>年末は「掃除」と「小さな修理」をまとめて片づける季節</h2>
+<p>換気扇・水回りの掃除に、棚のぐらつき直しや工具の点検まで。寒い時期に屋内で進めやすい作業を、段取りの記事と安全の基本から案内します。</p>
 </div>
-
-<section class="mt-12 bg-white rounded-2xl border border-stone-200 p-6">
-<h2 class="font-bold text-lg">このサイトについて</h2>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">「DIYラボ編集部」が運営する、DIY初心者向けの情報サイトです。工具や材料の選び方、作業の基本的な考え方を一般的な情報としてまとめています。製品の仕様や価格はメーカーや販売店によって変わります。また、作業方法は環境や条件によって適したやり方が異なるため、実際の作業では各製品の取扱説明書や専門店の案内もあわせてご確認ください。</p>
+<div>
+<a href="anzen.html" class="btn">安全の基本を見る →</a>
+</div>
 </section>
-<section class="mt-12 bg-white rounded-2xl border border-stone-200 p-6">
-<h2 class="font-bold text-base">おすすめのサービス（PR）</h2>
+
+<!-- 数字で見るDIY -->
+<section id="numbers">
+<div class="section-head">
+<h2>数字で見るDIYの目安</h2>
+<span class="sub">各記事で解説している一般的な目安</span>
+</div>
+<div class="stats">
+<div class="stat">
+<p class="num">10.8<span class="unit">〜14.4V</span></p>
+<p class="cap">初心者の最初の1台に<br>扱いやすい電圧クラス</p>
+</div>
+<div class="stat">
+<p class="num">20<span class="unit">〜40N・m</span></p>
+<p class="cap">家庭のDIY向けモデルの<br>最大トルクの目安</p>
+</div>
+<div class="stat">
+<p class="num">3<span class="unit">つの型</span></p>
+<p class="cap">測る・固定する・守る<br>作業前の基本動作</p>
+</div>
+</div>
+<p class="stats-note">※数値は製品や作業内容によって異なります。根拠と見方は各記事で解説しています。</p>
+</section>
+
+<!-- 編集部のメモ -->
+<section class="memo" style="max-width:44rem;margin-left:auto;margin-right:auto;">
+<p class="memo-label">編集部のメモ</p>
+<p>DIYでいちばん多い失敗は、工具の性能不足ではなく「測らずに始める」ことです。採寸する、材料を固定する、保護具をつける。この3つを作業の型として身につけるだけで、仕上がりと安全性は大きく変わります。このサイトの記事は、まずそこから書いています。</p>
+<p class="sign">─ DIYラボ編集部</p>
+</section>
+
+<!-- カテゴリ別導線 -->
+<section id="categories">
+<div class="section-head">
+<h2>カテゴリから探す</h2>
+<span class="sub">テーマ別の入り口</span>
+</div>
+<div class="cat-grid">
+<a href="driver.html"><span class="cat-name">電動工具</span><p class="cat-desc">ドライバー・ドリル・高圧洗浄機の選び方（3本）</p></a>
+<a href="tools.html"><span class="cat-name">工具の基礎</span><p class="cat-desc">最初にそろえる基本工具と買い足しの順番（1本）</p></a>
+<a href="mokuzai.html"><span class="cat-name">材料の基礎</span><p class="cat-desc">木材の種類と塗料、下地づくり（1本）</p></a>
+<a href="tana.html"><span class="cat-name">実践の考え方</span><p class="cat-desc">棚づくりの採寸・水平・固定方法（1本）</p></a>
+<a href="anzen.html"><span class="cat-name">安全</span><p class="cat-desc">保護具と電動工具の基本ルール（1本）</p></a>
+<a href="nenmatsu-diy.html"><span class="cat-name">掃除とDIY</span><p class="cat-desc">年末大掃除の段取り（1本）</p></a>
+</div>
+</section>
+
+<!-- 記事一覧 -->
+<section id="articles">
+<div class="section-head">
+<h2>記事一覧</h2>
+<span class="sub">全8本・新しい順</span>
+</div>
+<div class="post-list">
+<a href="nenmatsu-diy.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/9462224/pexels-photo-9462224.jpeg?auto=compress&cs=tinysrgb&w=400" alt="キッチンのシンクを掃除する手元" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.27</span><span class="p-cat">掃除とDIY</span></span>
+<h3>年末大掃除で役立つDIY｜換気扇・水回りの掃除の段取り</h3>
+<p class="p-ex">換気扇と水回りは段取りが大事。安全確認から部品外し、水垢落とし、高圧洗浄機の使い分けまで整理しました。</p>
+</span>
+</a>
+<a href="driver.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/1249611/pexels-photo-1249611.jpeg?auto=compress&cs=tinysrgb&w=400" alt="電動ドライバーで木材にネジを締める作業" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.25</span><span class="p-cat">電動工具</span></span>
+<h3>電動ドライバーの選び方｜ドリルドライバーとインパクトドライバーの違い</h3>
+<p class="p-ex">家具の組み立てにはどちらが向く？2つの違いと、電圧（ボルト数）の目安、初心者が最初に買うならどう選ぶかを解説します。</p>
+</span>
+</a>
+<a href="tools.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/1029243/pexels-photo-1029243.jpeg?auto=compress&cs=tinysrgb&w=400" alt="木の作業台に並べた手工具のフラットレイ" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.25</span><span class="p-cat">工具の基礎</span></span>
+<h3>基本工具セットの選び方｜最初にそろえるものと買い足しの順番</h3>
+<p class="p-ex">ドライバー、メジャー、水平器、のこぎり……。最初に必要なものと、作品ごとに買い足していく順番の考え方をまとめました。</p>
+</span>
+</a>
+<a href="mokuzai.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/8817836/pexels-photo-8817836.jpeg?auto=compress&cs=tinysrgb&w=400" alt="積み重ねた木材の板" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.25</span><span class="p-cat">材料の基礎</span></span>
+<h3>木材と塗料の基礎｜SPF材と集成材の違い、塗料の種類と下地づくり</h3>
+<p class="p-ex">ホームセンターでよく見る木材の特徴と使い分け、水性・油性塗料の違い、仕上がりを左右する下地処理の基本を解説します。</p>
+</span>
+</a>
+<a href="tana.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/14176327/pexels-photo-14176327.jpeg?auto=compress&cs=tinysrgb&w=400" alt="壁に取り付けた木製の棚と小物" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.25</span><span class="p-cat">実践の考え方</span></span>
+<h3>棚づくりの考え方｜採寸・水平の取り方と、壁の種類による固定方法の注意</h3>
+<p class="p-ex">DIYの定番「棚」を例に、採寸と水平の基本、石膏ボード壁やコンクリート壁など壁の種類ごとの固定の考え方をまとめました。</p>
+</span>
+</a>
+<a href="anzen.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/4889106/pexels-photo-4889106.jpeg?auto=compress&cs=tinysrgb&w=400" alt="作業台に置いた手袋と保護メガネ" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.25</span><span class="p-cat">安全</span></span>
+<h3>DIYの安全の基本｜保護具、電動工具の扱い方、賃貸住宅での注意点</h3>
+<p class="p-ex">ケガを防ぐ保護具の選び方、電動工具を使うときの基本ルール、賃貸で原状回復が必要な場合の工夫まで、安全面をまとめました。</p>
+</span>
+</a>
+<a href="drill.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5974058/pexels-photo-5974058.jpeg?auto=compress&cs=tinysrgb&w=400" alt="木材に電動ドリルで穴を開ける作業" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.26</span><span class="p-cat">電動工具</span></span>
+<h3>電動ドリルドライバーの選び方｜トルク・回転数・バッテリーの見方と最初に揃えるビット</h3>
+<p class="p-ex">スペック表の数値の読み方を解説。トルク（N・m）とクラッチ段数、高速／低速の使い分け、電圧と容量（Ah）の見方、最初に揃えるビットの種類をまとめました。</p>
+</span>
+</a>
+<a href="kouatsu.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5652626/pexels-photo-5652626.jpeg?auto=compress&cs=tinysrgb&w=400" alt="高圧洗浄機で家の外壁を洗う人" loading="lazy"></span>
+<span>
+<span class="p-meta"><span>2026.11.26</span><span class="p-cat">電動工具</span></span>
+<h3>高圧洗浄機の選び方｜水圧・給水方式の見方と使う場所の注意点</h3>
+<p class="p-ex">吐出圧力と水量のバランス、水道直結・自吸・タンクの違い、静音性と近隣への配慮、素材ごとの注意点、ノズルの種類を解説します。</p>
+</span>
+</a>
+</div>
+</section>
+
+<section class="panel">
+<h2>このサイトについて</h2>
+<p>「DIYラボ編集部」が運営する、DIY初心者向けの情報サイトです。工具や材料の選び方、作業の基本的な考え方を一般的な情報としてまとめています。製品の仕様や価格はメーカーや販売店によって変わります。また、作業方法は環境や条件によって適したやり方が異なるため、実際の作業では各製品の取扱説明書や専門店の案内もあわせてご確認ください。</p>
+<p>工具を買う前に、安全の基本を押さえておくと、作業中のヒヤリがぐっと減ります。まずは<a href="anzen.html">「DIYの安全の基本」</a>から読むのがおすすめです。保護具は最初の道具のひとつと考えてください。</p>
+</section>
+
+<section class="panel">
+<h2>おすすめのサービス（PR）</h2>
 <p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDN+FN8FEA+5A3M+5YRHE" rel="nofollow">人気のガジェット製品取り扱い</a>
 <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGUDN+FN8FEA+5A3M+5YRHE" alt=""></p>
 <div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDN+FN8FEA+5A3M+5ZMCH" rel="nofollow">
@@ -104,21 +206,25 @@
 <img border="0" width="1" height="1" src="https://www20.a8.net/0.gif?a8mat=4BGUDN+FQT10Y+53WA+66WOX" alt=""></div>
 <p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5928804&p_id=5382&pc_id=14711&pl_id=69989" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>DIY NURI2をチェックする</a><img src="//i.moshimo.com/af/i/impression?a_id=5928804&p_id=5382&pc_id=14711&pl_id=69989" width="1" height="1" style="border:none;" loading="lazy"></p>
 </section>
-<section class="mt-12 bg-white rounded-2xl border border-stone-200 p-6">
-<h2 class="font-bold text-base">omni-laboの関連サイト</h2>
-<p class="text-xs text-stone-500 mt-3 leading-loose"><a href="https://omni-labo.github.io/kosodate-navi/" class="underline">子育てのお金と手続きナビ</a> ｜ <a href="https://omni-labo.github.io/inu-navi/" class="underline">わんこと暮らしナビ</a> ｜ <a href="https://omni-labo.github.io/kakei-navi/" class="underline">家計見直しナビ</a> ｜ <a href="https://omni-labo.github.io/ryoko-navi/" class="underline">子連れ家族旅行ナビ</a> ｜ <a href="https://omni-labo.github.io/jitan-navi/" class="underline">時短家電ナビ</a> ｜ <a href="https://omni-labo.github.io/kyoiku-navi/" class="underline">子どもの習い事ナビ</a> ｜ <a href="https://omni-labo.github.io/camp-navi/" class="underline">家族キャンプ入門ナビ</a> ｜ <a href="https://omni-labo.github.io/work-navi/" class="underline">在宅ワーク環境ナビ</a> ｜ <a href="https://omni-labo.github.io/takushoku-navi/" class="underline">宅食・健康ごはんナビ</a> ｜ <a href="https://omni-labo.github.io/car-navi/" class="underline">カー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/baby-navi/" class="underline">ベビー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/hikkoshi-navi/" class="underline">引越し・新生活ナビ</a> ｜ <a href="https://omni-labo.github.io/biyou-navi/" class="underline">スキンケア入門ナビ</a> ｜ <a href="https://omni-labo.github.io/fitness-navi/" class="underline">おうちフィットネスナビ</a> ｜ <a href="https://omni-labo.github.io/engei-navi/" class="underline">ガーデニング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tsuri-navi/" class="underline">釣り入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tozan-navi/" class="underline">登山・ハイキング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/bosai-navi/" class="underline">防災グッズナビ</a> ｜ <a href="https://omni-labo.github.io/gift-navi/" class="underline">ギフト選びナビ</a></p>
+
+<section class="panel">
+<h2>omni-laboの関連サイト</h2>
+<p class="sisters"><a href="https://omni-labo.github.io/kosodate-navi/">子育てのお金と手続きナビ</a> ｜ <a href="https://omni-labo.github.io/inu-navi/">わんこと暮らしナビ</a> ｜ <a href="https://omni-labo.github.io/kakei-navi/">家計見直しナビ</a> ｜ <a href="https://omni-labo.github.io/ryoko-navi/">子連れ家族旅行ナビ</a> ｜ <a href="https://omni-labo.github.io/jitan-navi/">時短家電ナビ</a> ｜ <a href="https://omni-labo.github.io/kyoiku-navi/">子どもの習い事ナビ</a> ｜ <a href="https://omni-labo.github.io/camp-navi/">家族キャンプ入門ナビ</a> ｜ <a href="https://omni-labo.github.io/work-navi/">在宅ワーク環境ナビ</a> ｜ <a href="https://omni-labo.github.io/takushoku-navi/">宅食・健康ごはんナビ</a> ｜ <a href="https://omni-labo.github.io/car-navi/">カー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/baby-navi/">ベビー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/hikkoshi-navi/">引越し・新生活ナビ</a> ｜ <a href="https://omni-labo.github.io/biyou-navi/">スキンケア入門ナビ</a> ｜ <a href="https://omni-labo.github.io/fitness-navi/">おうちフィットネスナビ</a> ｜ <a href="https://omni-labo.github.io/engei-navi/">ガーデニング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tsuri-navi/">釣り入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tozan-navi/">登山・ハイキング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/bosai-navi/">防災グッズナビ</a> ｜ <a href="https://omni-labo.github.io/gift-navi/">ギフト選びナビ</a></p>
 </section>
 </main>
 
-<footer class="bg-neutral-800 border-t border-neutral-700">
-<div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-neutral-400 space-y-2">
-<p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-<p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-<p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-<p>© DIYラボ編集部</p>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">DIY入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© DIYラボ編集部</p>
 </div>
 </footer>
 
-<!-- rebuild 2026-11-26 -->
 </body>
 </html>

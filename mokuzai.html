@@ -5,78 +5,160 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>木材と塗料の基礎｜DIY入門ナビ</title>
 <meta name="description" content="SPF材と集成材の特徴と使い分け、水性・油性塗料の違い、仕上がりを左右する下地づくり（やすりがけ）の基本を解説します。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#F4F2EF] text-stone-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-neutral-800 border-b border-neutral-700 sticky top-0 z-40">
-  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="index.html" class="font-bold text-lg text-white">DIY入門<span class="text-orange-500">ナビ</span></a>
-    <nav class="text-sm space-x-4">
-      <a href="index.html#articles" class="text-neutral-300 hover:text-orange-400">記事一覧</a>
-      <a href="privacy.html" class="text-neutral-300 hover:text-orange-400">運営者情報</a>
-    </nav>
-  </div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">DIY入門<span class="accent">ナビ</span><small>DIY WORKSHOP NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-  <p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">材料の基礎</p>
-  <h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">木材と塗料の基礎｜SPF材と集成材の違い、塗料の種類と下地づくり</h1>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>材料の基礎</span><span class="sep">›</span><span>木材と塗料の基礎</span>
+</nav>
 
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">SPF材とは</h2>
-    <p>SPF材は、スプルース（Spruce）、パイン（Pine）、ファー（Fir）といった北米産の針葉樹をまとめた呼び名です。ホームセンターでは「2×4（ツーバイフォー）材」「1×4材」などの規格サイズで売られていることが多く、比較的安価で加工しやすいのが特徴です。やわらかめの木材なので、傷がつきやすい点と、反りや割れが出ることがある点には注意が必要です。買うときは、店頭で反りや大きな節（ふし）がないかを確認して選ぶのが基本です。</p>
+<span class="kicker">材料の基礎</span>
+<h1 class="article-title">木材と塗料の基礎<br>SPF材と集成材の違い、塗料の種類と下地づくり</h1>
+<p class="lede">ホームセンターでよく見るSPF材と集成材の特徴と使い分け、水性・油性塗料の違い、そして仕上がりを左右する下地づくり（やすりがけ）の基本を解説します。</p>
+<div class="byline">
+<span class="who">DIYラボ編集部</span>
+<span>公開：2026年11月25日</span>
+<span>読了目安：約6分</span>
+</div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/8817836/pexels-photo-8817836.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="積み重ねた木材の板">
+<figcaption>Photo: Ron Lach / Pexels</figcaption>
+</figure>
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#spf">SPF材とは</a></li>
+<li><a href="#shusei">集成材とは</a></li>
+<li><a href="#paint">塗料の種類</a></li>
+<li><a href="#shitaji">仕上がりを左右する下地づくり</a></li>
+<li><a href="#checklist">チェックリスト</a></li>
+</ol>
+</nav>
 
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">集成材とは</h2>
-    <p>集成材は、小さく切り分けた木材を接着剤で貼り合わせて板にした材料です。反りや割れが起きにくく、幅の広い板が取りやすいのが特徴で、棚板やテーブルの天板などによく使われます。パイン集成材などは価格も手ごろな部類で、1枚あたり数千円台からが目安です（サイズと厚みによって大きく変わります）。SPF材より硬めで、しっかりした作りに向いています。</p>
+<div class="prose">
 
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">塗料の種類</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li><strong>水性塗料</strong>：水で薄められ、道具も水で洗えます。においが比較的少なく、室内作業に向いています</li>
-      <li><strong>油性塗料</strong>：シンナー系の溶剤を使い、耐久性や耐水性が高いものが多い一方、においが強く換気が必須です</li>
-      <li><strong>オイルステイン・ワックス系</strong>：木目を生かして色をつける仕上げ材。塗膜を作らず木に浸透させるタイプが多く、木の質感を残したいときに使われます</li>
-      <li><strong>ニス</strong>：表面に透明な塗膜を作り、ツヤと保護効果を与えます</li>
-    </ul>
-    <p>屋内で使う家具には水性塗料が扱いやすく、屋外で使うものには屋外対応の防腐・防虫効果のある塗料を選ぶのが基本です。塗料ごとに乾燥時間や重ね塗りの可否が違うため、缶に書かれた使用方法を必ず確認してください。</p>
+<section id="spf">
+<h2><span class="no">01</span>SPF材とは</h2>
+<p>SPF材は、スプルース（Spruce）、パイン（Pine）、ファー（Fir）といった北米産の針葉樹をまとめた呼び名です。ホームセンターでは「2×4（ツーバイフォー）材」「1×4材」などの規格サイズで売られていることが多く、比較的安価で加工しやすいのが特徴です。やわらかめの木材なので、傷がつきやすい点と、反りや割れが出ることがある点には注意が必要です。買うときは、店頭で反りや大きな節（ふし）がないかを確認して選ぶのが基本です。</p>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">仕上がりを左右する下地づくり</h2>
-    <p>塗装の仕上がりは、塗る前の下地づくりで大きく変わります。基本の流れは、紙やすり（サンドペーパー）で表面を整えることです。番手（数字）が小さいほど粗く、大きいほど細かくなります。たとえば、#120〜#180で表面のざらつきを取り、#240前後で仕上げに整える、といった使い分けが一般的です。やすりがけの粉はよく払ってから塗装してください。また、木口（こぐち：木材の断面）は塗料を吸いやすいので、色ムラを防ぎたい場合は下塗り材を使う方法もあります。</p>
+<section id="shusei">
+<h2><span class="no">02</span>集成材とは</h2>
+<p>集成材は、小さく切り分けた木材を接着剤で貼り合わせて板にした材料です。反りや割れが起きにくく、幅の広い板が取りやすいのが特徴で、棚板やテーブルの天板などによく使われます。パイン集成材などは価格も手ごろな部類で、1枚あたり数千円台からが目安です（サイズと厚みによって大きく変わります）。SPF材より硬めで、しっかりした作りに向いています。</p>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">チェックリスト</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>用途（屋内／屋外、強度が必要か）に合った木材を選んだ</li>
-      <li>店頭で反り・割れ・大きな節を確認した</li>
-      <li>塗料は使用場所に対応した種類（屋内用／屋外用）を選んだ</li>
-      <li>やすりがけなどの下地づくりの手順を確認した</li>
-      <li>塗装時は換気をし、火気のない場所で作業する計画にした</li>
-    </ul>
-    <p class="text-sm text-stone-500">※木材や塗料の性質は製品によって異なります。各製品の表示や取扱説明をあわせてご確認ください。</p>
-  </div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="tana.html" class="text-neutral-300 font-bold underline">棚づくりの考え方｜採寸・水平の取り方と、壁の種類による固定方法の注意</a></li>
-      <li><a href="anzen.html" class="text-neutral-300 font-bold underline">DIYの安全の基本｜保護具、電動工具の扱い方、賃貸住宅での注意点</a></li>
-      <li><a href="drill.html" class="text-neutral-300 font-bold underline">電動ドリルドライバーの選び方｜トルク・回転数・バッテリーの見方と最初に揃えるビット</a></li>
-      <li><a href="driver.html" class="text-neutral-300 font-bold underline">電動ドライバーの選び方｜ドリルドライバーとインパクトドライバーの違い</a></li>
-    </ul>
-  </div>
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/221027/pexels-photo-221027.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="木の板に刷毛で塗料を塗る手元">
+<figcaption>Photo: Pixabay / Pexels</figcaption>
+</figure>
 
+<section id="paint">
+<h2><span class="no">03</span>塗料の種類</h2>
+<ul>
+<li><strong>水性塗料</strong>：水で薄められ、道具も水で洗えます。においが比較的少なく、室内作業に向いています</li>
+<li><strong>油性塗料</strong>：シンナー系の溶剤を使い、耐久性や耐水性が高いものが多い一方、においが強く換気が必須です</li>
+<li><strong>オイルステイン・ワックス系</strong>：木目を生かして色をつける仕上げ材。塗膜を作らず木に浸透させるタイプが多く、木の質感を残したいときに使われます</li>
+<li><strong>ニス</strong>：表面に透明な塗膜を作り、ツヤと保護効果を与えます</li>
+</ul>
+<p>屋内で使う家具には水性塗料が扱いやすく、屋外で使うものには屋外対応の防腐・防虫効果のある塗料を選ぶのが基本です。塗料ごとに乾燥時間や重ね塗りの可否が違うため、缶に書かれた使用方法を必ず確認してください。</p>
+</section>
 
-  <div class="mt-8 text-center">
-    <a href="index.html#articles" class="text-orange-700 font-bold underline">記事一覧に戻る</a>
-  </div>
+<section id="shitaji">
+<h2><span class="no">04</span>仕上がりを左右する下地づくり</h2>
+<p>塗装の仕上がりは、塗る前の下地づくりで大きく変わります。基本の流れは、紙やすり（サンドペーパー）で表面を整えることです。番手（数字）が小さいほど粗く、大きいほど細かくなります。たとえば、#120〜#180で表面のざらつきを取り、#240前後で仕上げに整える、といった使い分けが一般的です。やすりがけの粉はよく払ってから塗装してください。また、木口（こぐち：木材の断面）は塗料を吸いやすいので、色ムラを防ぎたい場合は下塗り材を使う方法もあります。</p>
+</section>
+
+<section id="checklist">
+<h2><span class="no">05</span>チェックリスト</h2>
+<ul class="check">
+<li><input type="checkbox"><span class="tx">用途（屋内／屋外、強度が必要か）に合った木材を選んだ</span></li>
+<li><input type="checkbox"><span class="tx">店頭で反り・割れ・大きな節を確認した</span></li>
+<li><input type="checkbox"><span class="tx">塗料は使用場所に対応した種類（屋内用／屋外用）を選んだ</span></li>
+<li><input type="checkbox"><span class="tx">やすりがけなどの下地づくりの手順を確認した</span></li>
+<li><input type="checkbox"><span class="tx">塗装時は換気をし、火気のない場所で作業する計画にした</span></li>
+</ul>
+<p class="note">※木材や塗料の性質は製品によって異なります。各製品の表示や取扱説明をあわせてご確認ください。</p>
+</section>
+
+</div>
+
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>材料選びで編集部が繰り返し書いているのは、「店頭で1枚ずつ見る」ことです。同じ棚に並ぶSPF材でも、反りや節の出方には1枚ごとに差があります。板を立てかけて端から覗く、表面に手を当ててみる——この一手間が、持ち帰ってからの「思っていたのと違う」を減らします。塗料も同様に、まず小さな缶で端材に試すのが安全です。</p>
+<p class="sign">─ DIYラボ編集部</p>
+</div>
+
+<div class="author-box">
+<div class="author-mark">D</div>
+<div>
+<h3>DIYラボ編集部</h3>
+<p>DIY初心者向けに、工具や材料の選び方と作業の基本を編集している編集部です。記事はメーカーの公式情報や製品の取扱説明書など、確認できる公開情報をもとに作成しています。仕様や価格は変わることがあるため、購入や作業の前には各製品の公式情報もあわせてご確認ください。</p>
+</div>
+</div>
+
+<nav class="prevnext">
+<a href="tools.html"><span class="dir">← 前の記事</span><span class="ttl">基本工具セットの選び方｜最初にそろえるものと買い足しの順番</span></a>
+<a href="tana.html" class="next"><span class="dir">次の記事 →</span><span class="ttl">棚づくりの考え方｜採寸・水平の取り方と、壁の種類による固定方法の注意</span></a>
+</nav>
+
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="tana.html">棚づくりの考え方｜採寸・水平の取り方と、壁の種類による固定方法の注意<span class="arr">→</span></a></li>
+<li><a href="anzen.html">DIYの安全の基本｜保護具、電動工具の扱い方、賃貸住宅での注意点<span class="arr">→</span></a></li>
+<li><a href="drill.html">電動ドリルドライバーの選び方｜トルク・回転数・バッテリーの見方と最初に揃えるビット<span class="arr">→</span></a></li>
+<li><a href="driver.html">電動ドライバーの選び方｜ドリルドライバーとインパクトドライバーの違い<span class="arr">→</span></a></li>
+</ul>
+</div>
 </main>
 
-<footer class="bg-neutral-800 border-t border-neutral-700">
-  <div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-neutral-400 space-y-2">
-    <p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-    <p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-    <p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-    <p>© DIYラボ編集部</p>
-  </div>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">DIY入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© DIYラボ編集部</p>
+</div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>

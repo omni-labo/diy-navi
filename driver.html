@@ -5,79 +5,158 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>電動ドライバーの選び方｜DIY入門ナビ</title>
 <meta name="description" content="ドリルドライバーとインパクトドライバーの違い、電圧（7.2V・10.8V・14.4V・18V）の目安、初心者が最初に選ぶときのポイントを解説します。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#F4F2EF] text-stone-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-neutral-800 border-b border-neutral-700 sticky top-0 z-40">
-  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-    <a href="index.html" class="font-bold text-lg text-white">DIY入門<span class="text-orange-500">ナビ</span></a>
-    <nav class="text-sm space-x-4">
-      <a href="index.html#articles" class="text-neutral-300 hover:text-orange-400">記事一覧</a>
-      <a href="privacy.html" class="text-neutral-300 hover:text-orange-400">運営者情報</a>
-    </nav>
-  </div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">DIY入門<span class="accent">ナビ</span><small>DIY WORKSHOP NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-  <p class="text-xs font-bold text-orange-700 bg-orange-50 inline-block px-2 py-1 rounded">電動工具</p>
-  <h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">電動ドライバーの選び方｜ドリルドライバーとインパクトドライバーの違い</h1>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>電動工具</span><span class="sep">›</span><span>電動ドライバーの選び方</span>
+</nav>
 
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">2つのタイプの違い</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li><strong>ドリルドライバー</strong>：回転のみで締め付けるタイプ。締め付けの強さ（トルク）を細かく調整できるクラッチ機能があり、締めすぎを防ぎやすい。穴あけとネジ締めの両方に使いやすい</li>
-      <li><strong>インパクトドライバー</strong>：回転に打撃（インパクト）を加えて強い力で締め付けるタイプ。長いネジや硬い材料への締め付けが得意な一方、力の調整は手の感覚頼りになりやすい</li>
-    </ul>
-    <p>家具の組み立てや小さな棚づくりが中心なら、力加減を調整しやすい<strong>ドリルドライバー</strong>が扱いやすいとされています。ウッドデッキや太い木材に長いネジをたくさん打ち込むような作業が多い場合は、インパクトドライバーが向きます。どちらも穴あけはできますが、インパクトドライバーで穴あけをする場合は、軸が六角軸のドリルビットが必要です。</p>
+<span class="kicker">電動工具</span>
+<h1 class="article-title">電動ドライバーの選び方<br>ドリルドライバーとインパクトドライバーの違い</h1>
+<p class="lede">電動ドライバーには、回転のみで締めるドリルドライバーと、打撃を加えるインパクトドライバーの2タイプがあります。違いと電圧の目安、価格帯、選ぶときのチェックポイントを整理しました。</p>
+<div class="byline">
+<span class="who">DIYラボ編集部</span>
+<span>公開：2026年11月25日</span>
+<span>読了目安：約5分</span>
+</div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/1249611/pexels-photo-1249611.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="電動ドライバーで木材にネジを締める作業">
+<figcaption>Photo: Bidvine / Pexels</figcaption>
+</figure>
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#types">2つのタイプの違い</a></li>
+<li><a href="#volt">電圧（ボルト数）の目安</a></li>
+<li><a href="#price">価格帯の目安</a></li>
+<li><a href="#checklist">選ぶときのチェックリスト</a></li>
+</ol>
+</nav>
 
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">電圧（ボルト数）の目安</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li><strong>7.2V前後</strong>：小型で軽いペン型など。家具の組み立てや軽作業向け</li>
-      <li><strong>10.8V前後</strong>：取り回しと力のバランスがよく、家庭のDIY全般に対応しやすいクラス</li>
-      <li><strong>14.4V</strong>：硬めの木材や少し本格的な木工にも対応しやすいクラス</li>
-      <li><strong>18V</strong>：パワーが大きく本格的な作業向け。ただし本体が重くなりがちで、価格帯も上がります</li>
-    </ul>
-    <p>電圧が高いほど力は強くなりますが、重さと価格も上がります。初心者の最初の1台としては、10.8V〜14.4Vクラスが扱いやすい目安です。同じメーカー・同じ電圧シリーズでそろえると、バッテリーを他の電動工具と共用できる場合が多い点もチェックポイントです。</p>
+<div class="prose">
 
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">価格帯の目安</h2>
-    <p>充電式のドリルドライバーは、バッテリーと充電器が付いたセットで数千円台の入門モデルから、1万円〜2万円台のものが中心的な価格帯です。インパクトドライバーも同様におおむね1万円〜2万円台が中心で、18Vクラスや高性能モデルはそれ以上になります。価格は時期や販売店によって変わるため、あくまで目安として考えてください。</p>
+<section id="types">
+<h2><span class="no">01</span>2つのタイプの違い</h2>
+<ul>
+<li><strong>ドリルドライバー</strong>：回転のみで締め付けるタイプ。締め付けの強さ（トルク）を細かく調整できるクラッチ機能があり、締めすぎを防ぎやすい。穴あけとネジ締めの両方に使いやすい</li>
+<li><strong>インパクトドライバー</strong>：回転に打撃（インパクト）を加えて強い力で締め付けるタイプ。長いネジや硬い材料への締め付けが得意な一方、力の調整は手の感覚頼りになりやすい</li>
+</ul>
+<p>家具の組み立てや小さな棚づくりが中心なら、力加減を調整しやすい<strong>ドリルドライバー</strong>が扱いやすいとされています。ウッドデッキや太い木材に長いネジをたくさん打ち込むような作業が多い場合は、インパクトドライバーが向きます。どちらも穴あけはできますが、インパクトドライバーで穴あけをする場合は、軸が六角軸のドリルビットが必要です。</p>
+</section>
 
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">選ぶときのチェックリスト</h2>
-    <ul class="list-disc pl-6 space-y-1">
-      <li>主な用途（家具組み立て／木工／長いネジの締め付け）に合ったタイプを選んだ</li>
-      <li>電圧は用途に対して過不足のないクラスにした（重すぎないか）</li>
-      <li>ビット（先端工具）の種類がそろっているか、買い足しやすい規格かを確認した</li>
-      <li>バッテリーが2個付属するか、予備を買えるかを確認した</li>
-      <li>使う前に、取扱説明書の安全上の注意を読んだ</li>
-    </ul>
-    <p class="text-sm text-stone-500">※仕様や価格は製品によって異なります。購入前にメーカーの公式情報でご確認ください。</p>
-  </div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-orange-600 pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="tools.html" class="text-neutral-300 font-bold underline">基本工具セットの選び方｜最初にそろえるものと買い足しの順番</a></li>
-      <li><a href="mokuzai.html" class="text-neutral-300 font-bold underline">木材と塗料の基礎｜SPF材と集成材の違い、塗料の種類と下地づくり</a></li>
-      <li><a href="tana.html" class="text-neutral-300 font-bold underline">棚づくりの考え方｜採寸・水平の取り方と、壁の種類による固定方法の注意</a></li>
-      <li><a href="anzen.html" class="text-neutral-300 font-bold underline">DIYの安全の基本｜保護具、電動工具の扱い方、賃貸住宅での注意点</a></li>
-    </ul>
-  </div>
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/8811530/pexels-photo-8811530.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="木の作業台に置いたコードレスドリルの接写">
+<figcaption>Photo: Jonathan Cooper / Pexels</figcaption>
+</figure>
 
+<section id="volt">
+<h2><span class="no">02</span>電圧（ボルト数）の目安</h2>
+<ul>
+<li><strong>7.2V前後</strong>：小型で軽いペン型など。家具の組み立てや軽作業向け</li>
+<li><strong>10.8V前後</strong>：取り回しと力のバランスがよく、家庭のDIY全般に対応しやすいクラス</li>
+<li><strong>14.4V</strong>：硬めの木材や少し本格的な木工にも対応しやすいクラス</li>
+<li><strong>18V</strong>：パワーが大きく本格的な作業向け。ただし本体が重くなりがちで、価格帯も上がります</li>
+</ul>
+<p>電圧が高いほど力は強くなりますが、重さと価格も上がります。初心者の最初の1台としては、10.8V〜14.4Vクラスが扱いやすい目安です。同じメーカー・同じ電圧シリーズでそろえると、バッテリーを他の電動工具と共用できる場合が多い点もチェックポイントです。</p>
+</section>
 
-  <div class="mt-8 text-center">
-    <a href="index.html#articles" class="text-orange-700 font-bold underline">記事一覧に戻る</a>
-  </div>
+<section id="price">
+<h2><span class="no">03</span>価格帯の目安</h2>
+<p>充電式のドリルドライバーは、バッテリーと充電器が付いたセットで数千円台の入門モデルから、1万円〜2万円台のものが中心的な価格帯です。インパクトドライバーも同様におおむね1万円〜2万円台が中心で、18Vクラスや高性能モデルはそれ以上になります。価格は時期や販売店によって変わるため、あくまで目安として考えてください。</p>
+</section>
+
+<section id="checklist">
+<h2><span class="no">04</span>選ぶときのチェックリスト</h2>
+<ul class="check">
+<li><input type="checkbox"><span class="tx">主な用途（家具組み立て／木工／長いネジの締め付け）に合ったタイプを選んだ</span></li>
+<li><input type="checkbox"><span class="tx">電圧は用途に対して過不足のないクラスにした（重すぎないか）</span></li>
+<li><input type="checkbox"><span class="tx">ビット（先端工具）の種類がそろっているか、買い足しやすい規格かを確認した</span></li>
+<li><input type="checkbox"><span class="tx">バッテリーが2個付属するか、予備を買えるかを確認した</span></li>
+<li><input type="checkbox"><span class="tx">使う前に、取扱説明書の安全上の注意を読んだ</span></li>
+</ul>
+<p class="note">※仕様や価格は製品によって異なります。購入前にメーカーの公式情報でご確認ください。</p>
+</section>
+
+</div>
+
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>最初の1台選びで編集部が大切だと考えているのは、「いちばん重い作業」ではなく「いちばん多い作業」に合わせることです。家具の組み立てが中心なら軽さと調整のしやすさが効いてきますし、長いネジを多用するなら話は変わります。店頭ではスペック表だけでなく、実際に手に持ったときの重さと握りやすさも判断材料にしてください。</p>
+<p class="sign">─ DIYラボ編集部</p>
+</div>
+
+<div class="author-box">
+<div class="author-mark">D</div>
+<div>
+<h3>DIYラボ編集部</h3>
+<p>DIY初心者向けに、工具や材料の選び方と作業の基本を編集している編集部です。記事はメーカーの公式情報や製品の取扱説明書など、確認できる公開情報をもとに作成しています。仕様や価格は変わることがあるため、購入や作業の前には各製品の公式情報もあわせてご確認ください。</p>
+</div>
+</div>
+
+<nav class="prevnext">
+<a href="nenmatsu-diy.html"><span class="dir">← 前の記事</span><span class="ttl">年末大掃除で役立つDIY｜換気扇・水回りの掃除の段取り</span></a>
+<a href="tools.html" class="next"><span class="dir">次の記事 →</span><span class="ttl">基本工具セットの選び方｜最初にそろえるものと買い足しの順番</span></a>
+</nav>
+
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="tools.html">基本工具セットの選び方｜最初にそろえるものと買い足しの順番<span class="arr">→</span></a></li>
+<li><a href="mokuzai.html">木材と塗料の基礎｜SPF材と集成材の違い、塗料の種類と下地づくり<span class="arr">→</span></a></li>
+<li><a href="tana.html">棚づくりの考え方｜採寸・水平の取り方と、壁の種類による固定方法の注意<span class="arr">→</span></a></li>
+<li><a href="anzen.html">DIYの安全の基本｜保護具、電動工具の扱い方、賃貸住宅での注意点<span class="arr">→</span></a></li>
+</ul>
+</div>
 </main>
 
-<footer class="bg-neutral-800 border-t border-neutral-700">
-  <div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-neutral-400 space-y-2">
-    <p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-    <p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-    <p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-    <p>© DIYラボ編集部</p>
-  </div>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">DIY入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© DIYラボ編集部</p>
+</div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
