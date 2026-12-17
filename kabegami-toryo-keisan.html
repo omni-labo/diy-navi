@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>壁紙・塗料の必要量計算｜壁の幅・高さから何m・何L要る？｜DIY入門ナビ</title>
+<meta name="description" content="壁の幅と高さ、窓・ドアの面積を入れるだけで、壁紙の必要量（m）と塗料の必要量（L）の目安を計算できる無料ツール。ロス10％込み、塗布量は商品表示に合わせて変更できます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://omni-labo.github.io/diy-navi/kabegami-toryo-keisan.html">
+<meta property="og:title" content="壁紙・塗料の必要量計算｜壁の幅・高さから何m・何L要る？｜DIY入門ナビ">
+<meta property="og:description" content="壁の幅と高さ、窓・ドアの面積を入れるだけで、壁紙の必要量（m）と塗料の必要量（L）の目安を計算できる無料ツール。ロス10％込み、塗布量は商品表示に合わせて変更できます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/diy-navi/kabegami-toryo-keisan.html">
+<meta property="og:site_name" content="DIY入門ナビ">
+<meta name="twitter:card" content="summary">
+<style>
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem;margin:1.5rem 0}
+.calc label{display:block;font-weight:700;margin:.9rem 0 .3rem}
+.calc input{width:100%;padding:.65rem .8rem;font-size:1rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.calc .hint{font-size:.85rem;color:var(--ink-soft);margin-top:.25rem}
+.calc-result{background:var(--paper-deep);border-radius:10px;padding:1.1rem;margin-top:1.3rem;line-height:2}
+.calc-result strong{font-size:1.25rem;color:var(--accent-deep)}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="site-head"><div class="site-head-in">
+<a href="index.html" class="logo">DIY入門<span class="accent">ナビ</span><small>DIY WORKSHOP NAVI</small></a>
+<nav class="site-nav"><a href="index.html#articles">記事一覧</a><a href="index.html#categories">カテゴリ</a><a href="privacy.html">運営者情報</a></nav>
+</div></header>
+<main class="wrap-narrow">
+<nav class="crumbs"><a href="index.html">トップ</a><span class="sep">›</span><span>計算ツール</span><span class="sep">›</span><span>壁紙・塗料の必要量計算｜壁の幅・高さから何m・何L要る？</span></nav>
+<span class="kicker">計算ツール</span>
+<h1 class="article-title">壁紙・塗料の必要量計算｜壁の幅・高さから何m・何L要る？</h1>
+<p class="lede">結論は、壁の面積から窓・ドアを引いて、壁紙はロス込みで長さに、塗料は塗り回数と塗布量で量に換算することです。寸法を入れると、その場で目安が出ます。</p>
+<div class="byline"><span class="who">DIYラボ編集部</span><span>公開：2026年12月17日</span></div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。計算はブラウザ内だけで行い、入力内容を送信・保存しません。</p>
+<div class="prose">
+
+<section><h2><span class="no">01</span>壁の寸法を入れる</h2>
+<p>貼る・塗る壁の合計の幅と高さ、窓やドアなど貼らない・塗らない部分の面積を入れると、壁紙の長さと塗料の量の目安を計算します。複数面ある場合は、幅を合計して入れてください。</p>
+<div class="calc">
+<label for="w">壁の幅の合計（m）</label><input id="w" type="number" min="0" step="0.1" value="3.6">
+<label for="h">壁の高さ（m）</label><input id="h" type="number" min="0" step="0.1" value="2.4">
+<label for="open">窓・ドアなど除く面積（㎡）</label><input id="open" type="number" min="0" step="0.1" value="1.5">
+<p class="hint">例：幅0.8m×高さ2.0mのドアは1.6㎡です。</p>
+<label for="rollw">壁紙の幅（cm）</label><input id="rollw" type="number" min="1" step="0.5" value="92">
+<p class="hint">入力例：国内の量産クロスで多い92cm幅。買う商品の有効幅に合わせてください。</p>
+<label for="cover">塗料1Lで塗れる面積（㎡/L・1回塗り）</label><input id="cover" type="number" min="0.1" step="0.5" value="7">
+<p class="hint">入力例：カンペハピオ室内かべ用塗料は0.7Lで約4.9〜7㎡（1Lあたり約7〜10㎡）と表示されるため、少ない側の7㎡/Lを初期値にしています。実際の缶の表示に合わせてください。</p>
+<label for="coats">塗り回数（回）</label><input id="coats" type="number" min="1" step="1" value="2">
+<div class="calc-result" id="result" aria-live="polite"></div>
+</div></section>
+<section><h2><span class="no">02</span>計算のしかたと出典</h2>
+<p>貼る・塗る面積＝幅×高さ−窓・ドア等の面積です。壁紙は、裁断や柄合わせのロスとして面積に10％を上乗せし、壁紙の幅で割って必要な長さの目安としています（柄のリピートが大きい壁紙では、さらに多めに必要です）。塗料は、面積×塗り回数÷1Lで塗れる面積で必要量を出しています。</p>
+<p>出典：塗布量の例はカンペハピオ「室内かべ用塗料」の商品表示（0.7Lで約4.9〜7㎡、1回塗り）。壁紙の幅92cmはサンゲツ等の量産クロスで一般的な有効幅の例です。いずれも商品ごとに異なるため、購入前に商品表示で確認してください。結果は購入量の目安で、不足を避けるため切り上げて買うのが安全です。</p>
+</section>
+<script>
+(function(){
+ var ids=['w','h','open','rollw','cover','coats'];
+ function num(id){return parseFloat(document.getElementById(id).value)||0;}
+ function calc(){
+  var area=Math.max(0,num('w')*num('h')-num('open'));
+  var rollw=num('rollw')/100, cover=num('cover'), coats=Math.max(1,num('coats'));
+  var paper=rollw>0?area*1.1/rollw:0;
+  var paint=cover>0?area*coats/cover:0;
+  document.getElementById('result').innerHTML=
+   '貼る・塗る面積：<strong>'+area.toFixed(2)+' ㎡</strong><br>'+
+   '壁紙の必要量の目安：<strong>約 '+paper.toFixed(1)+' m</strong>（ロス10％込み、1m単位で買うなら '+Math.ceil(paper)+' m）<br>'+
+   '塗料の必要量の目安：<strong>約 '+paint.toFixed(2)+' L</strong>（'+coats+'回塗り）';
+ }
+ ids.forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+ calc();
+})();
+</script>
+
+<p>壁紙や塗料、張り替え・塗装の道具はAmazonでも探せます（PR）。</p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5926964&p_id=170&pc_id=185&pl_id=4064" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>AmazonでDIYの道具・材料を探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5926964&p_id=170&pc_id=185&pl_id=4064" width="1" height="1" style="border:none;" loading="lazy" alt=""></p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://af.moshimo.com/af/c/click?a_id=5925534&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%A3%81%E7%B4%99%20%E8%A3%9C%E4%BF%AE%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>楽天市場で壁紙 補修を探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5925534&p_id=54&pc_id=54&pl_id=616" width="1" height="1" style="border:none;" loading="lazy" alt=""></p>
+<div class="memo"><p class="memo-label">あわせて読みたい</p><p><a href="kabegami.html">壁紙・クロスの張り替え入門｜剥がし方とのり付き・のりなしの違い</a><br><a href="mokuzai.html">木材と塗料の基礎</a></p></div>
+</div>
+</main>
+<footer class="site-foot"><div class="foot-in">
+<p class="foot-logo">DIY入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav"><a href="index.html#articles">記事一覧</a><a href="index.html#categories">カテゴリ</a><a href="privacy.html">プライバシーポリシー・運営者情報</a><a href="policy.html">選定基準・編集ポリシー</a></nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note">© DIYラボ編集部</p>
+</div></footer>
+<script>
+(function(){var bar=document.getElementById('progress');function onScroll(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;if(bar)bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();
+</script>
+</body>
+</html>
